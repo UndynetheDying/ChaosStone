@@ -13,6 +13,7 @@ namespace ChaosStone.Content.Items.Weapons
 			Item.UseSound = SoundID.Item71;
 			Item.SetShopValues(ItemRarityColor.LightRed4, 10000);
 			Item.damage = 90;
+			Item.DamageType = DamageClass.Magic;
 			Item.useTime = 12;
 			Item.useAnimation = 12;
 			Item.shoot = ProjectileID.SnowBallFriendly;
@@ -42,7 +43,7 @@ namespace ChaosStone.Content.Items.Weapons
 				if (!player.HasBuff(ModContent.BuffType<Buffs.UpliftDebuff>())) {
 					// A negative Y value moves the player UPWARD.
 					// -15f is a sharp jump. Adjust this value to change the intensity.
-					player.velocity.Y = -15f; 
+					player.velocity.Y = -20f; 
 					player.AddBuff(ModContent.BuffType<Buffs.UpliftDebuff>(), 180); // 3 seconds
 
 					if (Main.netMode == NetmodeID.MultiplayerClient)
