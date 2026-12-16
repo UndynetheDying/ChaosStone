@@ -180,6 +180,11 @@ Items: {
 		DisplayName: Uplift Whip
 		Tooltip: Whip this up you lift
 	}
+
+	ImmolationBlade: {
+		Tooltip: ""
+		DisplayName: Immolation Blade
+	}
 }
 
 Projectiles: {
