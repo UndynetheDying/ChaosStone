@@ -185,6 +185,11 @@ Items: {
 		Tooltip: ""
 		DisplayName: Immolation Blade
 	}
+
+	ReallyLongStick: {
+		DisplayName: Really Long Stick
+		Tooltip: Who brings a stick to a knife fight?
+	}
 }
 
 Projectiles: {

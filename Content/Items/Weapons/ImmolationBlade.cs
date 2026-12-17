@@ -21,5 +21,12 @@ namespace ChaosStone.Content.Items.Weapons
             Item.UseSound = SoundID.Item1;
             Item.autoReuse = true;
         }
+        public override void AddRecipes() {
+			CreateRecipe()
+				.AddIngredient(ItemID.AdamantiteSword)
+                .AddIngredient(ItemID.HallowedBar, 10)
+				.AddTile(TileID.MythrilAnvil)
+				.Register();
+		}
     }
 }
